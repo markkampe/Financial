@@ -51,8 +51,9 @@
 "ATT*PAYMENT", Utilities, "ATT Fiber", REPLACE
 "LADWP*", Utilities, "DWP", REPLACE
 "PROPANEWESTCOAST", Utilities, "Propane", REPLACE
-"SO CAL GAS*", Utilities, "socal gas", REPLACE
-"SoCalGas*", Utilities, "socal gas", REPLACE
+"SOCAL GAS*", Utilities, "socal gas", REPLACE
+#"SoCalGas*", Utilities, "socal gas", REPLACE
+#"SO CAL GAS*", Utilities, "socal gas", REPLACE
 "SO CAL EDISON *", Utilities, "Tall Pines power", REPLACE
 "*SO CAL EDISON *", Utilities, "Tall Pines power", REPLACE
 "*FRONTIER*", Utilities, "TP Internet", REPLACE
