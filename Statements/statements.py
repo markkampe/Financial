@@ -466,7 +466,7 @@ class Statement:
 
         # output the statistics
         msg = "\n"
-        msg += "STATISTICS: "
+        msg += "CATEGORIZATION: "
         msg += "tagged="
         msg += str(self.tagged)
         msg += "\tmatched="
